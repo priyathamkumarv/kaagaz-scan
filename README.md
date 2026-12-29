@@ -9,6 +9,14 @@
 - Offline Tesseract English, Telugu or both OCR. Extract all pages, copy text, export TXT, and search saved title/OCR text. OCR text is saved locally as metadata; it is not embedded as a hidden searchable PDF text layer.
 - App-private PDF library, rename, delete, export and Android share sheet. Export before uninstalling; app-private files are deleted when the app is uninstalled.
 
+## Technology stack
+- **Programming language:** Java 8 (Android application source).
+- **User interface:** Native Android UI and Android SDK APIs; no WebView-based framework.
+- **Build system:** Gradle with the Android Gradle Plugin (JDK 17+ for building).
+- **Offline OCR:** Tesseract4Android, with English and Telugu language models.
+- **PDF processing:** PDFBox-Android.
+- **Minimum Android version:** Android 7.0 (API 24).
+
 ## Build
 Install Android Studio (JDK 17+), Android SDK 35 and Gradle 8.9+. Clone this repository and run:
 
